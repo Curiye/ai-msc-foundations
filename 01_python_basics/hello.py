@@ -1,0 +1,1 @@
+print("Diyaar-garowga MSc in AI wuu bilaabmay!")
